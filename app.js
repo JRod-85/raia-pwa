@@ -73,6 +73,7 @@ function guardarRascunho() {
 function atualizarSalvo() {
   const el = $('#estado-salvo');
   const salvo = S.estado.meta.salvo_em;
+  document.body.classList.toggle('sujo', !!S.sujo);
   el.className = 'salvo' + (S.sujo ? ' sujo' : '');
   el.textContent = S.sujo ? '● não salvo' : salvo ? 'salvo ' + new Date(salvo).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' }) : 'caso novo';
 }
@@ -234,9 +235,18 @@ function renderView(manterScroll) {
   const v = $('#view'); v.replaceChildren(cabecalho(aba));
   const fn = { inicio: pgInicio, documento: pgDocumento, fatos: pgFatos, tabela: pgTabela, conclusao: pgConclusao, conferencia: pgConferencia, prompts: pgPrompts, blocos: pgBlocos, listas: pgListas }[aba.tipo];
   v.append(fn(aba));
+  v.append(navPagina(aba));
   if (aba.tipo === 'inicio') v.firstChild.remove();
   atualizarDerivados();
   if (manterScroll) window.scrollTo({ top: y });
+}
+
+function navPagina(aba) {
+  const abas = S.cfg.abas; const i = abas.findIndex((a) => a.id === aba.id);
+  const ant = abas[i - 1], prox = abas[i + 1];
+  return h('div', { class: 'navpag' },
+    ant ? h('button', { class: 'btn', onclick: () => ir(ant.id) }, '← ' + ant.titulo) : h('span'),
+    prox ? h('button', { class: 'btn', onclick: () => ir(prox.id) }, prox.titulo + ' →') : h('span'));
 }
 
 // ---- Início
@@ -368,10 +378,10 @@ function pgConferencia() {
     h('div', { class: 'stat' }, h('b', null, String(c.pendencias)), h('span', null, 'Pendências impeditivas')),
     h('div', { class: 'stat' }, h('b', null, String(c.atencoes)), h('span', null, 'Pontos de atenção'))));
   const idPorTitulo = Object.fromEntries(S.cfg.abas.map((a) => [a.titulo, a.id]));
-  frag.append(h('div', { class: 'cartao', style: 'overflow:auto' }, h('table', { class: 'tab' },
+  frag.append(h('div', { class: 'cartao', style: 'overflow:auto' }, h('table', { class: 'tab resp' },
     h('thead', null, h('tr', null, ['#', 'Aba', 'Verificação', 'Qtde', 'Resultado', ''].map((t) => h('th', null, t)))),
-    h('tbody', null, c.linhas.map((x) => h('tr', null, h('td', null, String(x.n)), h('td', null, x.aba), h('td', null, x.verificacao), h('td', null, String(x.qtde)), h('td', null, chipSit(x.resultado)),
-      h('td', null, h('button', { class: 'link', onclick: () => ir(idPorTitulo[x.aba]) }, 'Abrir →'))))))));
+    h('tbody', null, c.linhas.map((x) => h('tr', { class: 'r-' + slugCls(x.resultado) }, h('td', { class: 'c-n', dataset: { rot: '#' } }, String(x.n)), h('td', { class: 'c-aba', dataset: { rot: 'Aba' } }, x.aba), h('td', { class: 'c-ver', dataset: { rot: 'Verificação' } }, x.verificacao), h('td', { class: 'c-q', dataset: { rot: 'Qtde' } }, String(x.qtde)), h('td', { class: 'c-res', dataset: { rot: 'Resultado' } }, chipSit(x.resultado)),
+      h('td', { class: 'c-ir' }, h('button', { class: 'link', onclick: () => ir(idPorTitulo[x.aba]) }, 'Abrir →'))))))));
   return frag;
 }
 
@@ -543,6 +553,17 @@ async function backupTotal() {
   toast(`Backup com ${regs.length} caso(s) exportado`);
 }
 
+// ------------------------------------------------------------------ menu "Mais"
+function abrirMais() {
+  const item = (rot, fn) => h('button', { class: 'btn item-mais', onclick: () => { fechar(); fn(); } }, rot);
+  const escuro = document.documentElement.dataset.tema === 'escuro';
+  modal([h('h2', null, 'Mais ações'), h('div', { class: 'lista-mais' },
+    item('Novo caso em branco', novoCaso), item('Salvar como…', () => salvar(true)),
+    item(escuro ? '☀️ Modo claro' : '🌙 Modo escuro', () => aplicarTema(escuro ? 'claro' : 'escuro')),
+    promptInstalar ? item('Instalar aplicativo', () => $('#btn-instalar').click()) : null),
+    h('div', { class: 'rodape' }, h('button', { class: 'btn', onclick: fechar }, 'Fechar'))]);
+}
+
 // ------------------------------------------------------------------ tema
 function aplicarTema(t) { document.documentElement.dataset.tema = t; localStorage.setItem('raia:tema', t); }
 
@@ -562,6 +583,7 @@ async function iniciar() {
   $('#btn-salvar-como').onclick = () => salvar(true);
   $('#btn-abrir').onclick = abrirDialogo;
   $('#btn-novo').onclick = novoCaso;
+  $('#btn-mais').onclick = abrirMais;
   $('#btn-exportar').onclick = exportar;
   $('#btn-tema').onclick = () => aplicarTema(document.documentElement.dataset.tema === 'escuro' ? 'claro' : 'escuro');
   $('#btn-menu').onclick = () => document.body.classList.toggle('menu-aberto');

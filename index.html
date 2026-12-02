@@ -2,7 +2,7 @@
 <html lang="pt-BR" data-tema="claro">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RAIA — Redação Assistida por Inteligência Artificial</title>
 <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
 <meta name="theme-color" content="#000000">
@@ -38,18 +38,19 @@
       <button id="btn-menu" class="icone only-mobile" title="Menu" aria-label="Abrir menu">☰</button>
       <div class="caso">
         <label for="nome-caso">Caso</label>
-        <input id="nome-caso" type="text" placeholder="Nome do caso (usado ao salvar)" autocomplete="off">
+        <input id="nome-caso" type="text" placeholder="Nome do caso" title="Nome do caso (usado ao salvar)" autocomplete="off">
         <span id="estado-salvo" class="salvo" aria-live="polite"></span>
       </div>
       <div id="pilula" class="pilula" title="Situação da Conferência"></div>
       <div class="acoes">
-        <button id="btn-instalar" class="btn sutil" title="Instalar o aplicativo neste dispositivo" hidden>Instalar</button>
-        <button id="btn-novo" class="btn sutil" title="Novo caso em branco">Novo</button>
+        <button id="btn-instalar" class="btn sutil secundario" title="Instalar o aplicativo neste dispositivo" hidden>Instalar</button>
+        <button id="btn-novo" class="btn sutil secundario" title="Novo caso em branco">Novo</button>
         <button id="btn-abrir" class="btn sutil" title="Abrir caso salvo ou importar JSON">Abrir</button>
         <button id="btn-salvar" class="btn primario" title="Salvar o preenchimento (Ctrl+S)">Salvar</button>
-        <button id="btn-salvar-como" class="btn sutil" title="Salvar como novo arquivo">Salvar como</button>
-        <button id="btn-exportar" class="btn destaque" title="Exportar todo o preenchimento em JSON">Exportar JSON</button>
-        <button id="btn-tema" class="icone" title="Alternar modo escuro" aria-label="Alternar modo escuro"></button>
+        <button id="btn-salvar-como" class="btn sutil secundario" title="Salvar como novo arquivo">Salvar como</button>
+        <button id="btn-mais" class="btn sutil so-mais" title="Mais ações" aria-label="Mais ações">⋯ Mais</button>
+        <button id="btn-exportar" class="btn destaque" title="Exportar todo o preenchimento em JSON"><span class="rot-longo">Exportar JSON</span><span class="rot-curto">Exportar</span></button>
+        <button id="btn-tema" class="icone secundario" title="Alternar modo escuro" aria-label="Alternar modo escuro"></button>
       </div>
     </header>
     <main id="view" tabindex="-1"></main>
