@@ -283,7 +283,7 @@
   function exportar(estIn) {
     const est = normalizar(estIn), doc = compor(est), ord = ordenarElementos(est);
     return {
-      app: 'RAIA — Redação Assistida por Inteligência Artificial', versao_esquema: 2, exportado_em: new Date().toISOString(),
+      app: 'Relatório policial Assistido por Inteligência Artificial - RAIA', versao_esquema: 2, exportado_em: new Date().toISOString(),
       caso: est.meta.nome || '', estado: est,
       ipj: { texto: doc.texto, abertura: doc.abertura, secoes: doc.secoes, fecho: doc.fecho, pendencias: doc.pendencias.map((p) => p.x) },
       elementos_ordem_cronologica: ord.lista.map((e) => ({ numero: ord.num[e.id], ...e })),
