@@ -1,7 +1,7 @@
 /* RAIA — service worker: guarda o aplicativo no aparelho para uso offline.
  * Não intercepta nem envia dados do usuário; só armazena os arquivos estáticos do próprio app. */
-const VERSAO = 'raia-v4';
-const ARQUIVOS = ['./', 'index.html', 'style.css', 'app.js', 'core.js', 'db.js', 'config.json', 'manifest.webmanifest',
+const VERSAO = 'raia-v5';
+const ARQUIVOS = ['./', 'index.html', 'style.css', 'app.js', 'core.js', 'docx.js', 'db.js', 'dados.json', 'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {

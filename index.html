@@ -6,7 +6,7 @@
 <title>RAIA — Redação Assistida por Inteligência Artificial</title>
 <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
 <meta name="theme-color" content="#000000">
-<meta name="description" content="RAIA — coleta estruturada de dados para a IPJ. Funciona offline; os dados ficam somente no dispositivo.">
+<meta name="description" content="RAIA — preencha o essencial e gere a IPJ. Funciona offline; os dados ficam somente no dispositivo.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="mobile-web-app-capable" content="yes">
@@ -15,7 +15,6 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="style.css">
 <script>
-  // aplica o tema antes de pintar (evita "flash")
   (function () {
     var t = localStorage.getItem('raia:tema');
     if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro';
@@ -24,43 +23,31 @@
 </script>
 </head>
 <body>
-<div id="app">
-  <aside id="nav" aria-label="Navegação">
-    <div class="marca">
-      <div class="logo" aria-hidden="true">R</div>
-      <div><strong>RAIA</strong><small>Redação Assistida por<br>Inteligência Artificial</small></div>
+<header id="topo">
+  <div class="marca"><span class="logo" aria-hidden="true">R</span><strong>RAIA</strong></div>
+  <input id="nome-caso" type="text" placeholder="Nome do caso" autocomplete="off" aria-label="Nome do caso">
+  <span id="estado-salvo" class="salvo" aria-live="polite"></span>
+  <span id="pilula" class="pilula"></span>
+  <div class="acoes">
+    <button id="btn-salvar" class="btn primario">Salvar</button>
+    <div class="menu-wrap">
+      <button id="btn-mais" class="btn icone" aria-label="Mais opções">⋯</button>
+      <div id="menu-mais" class="menu" hidden></div>
     </div>
-    <nav id="menu"></nav>
-    <div class="nav-rodape">Dados salvos somente neste dispositivo · funciona offline</div>
-  </aside>
-  <div id="conteudo">
-    <header id="topo">
-      <button id="btn-menu" class="icone only-mobile" title="Menu" aria-label="Abrir menu">☰</button>
-      <div class="caso">
-        <label for="nome-caso">Caso</label>
-        <input id="nome-caso" type="text" placeholder="Nome do caso" title="Nome do caso (usado ao salvar)" autocomplete="off">
-        <span id="estado-salvo" class="salvo" aria-live="polite"></span>
-      </div>
-      <div id="pilula" class="pilula" title="Situação da Conferência"></div>
-      <div class="acoes">
-        <button id="btn-instalar" class="btn sutil secundario" title="Instalar o aplicativo neste dispositivo" hidden>Instalar</button>
-        <button id="btn-novo" class="btn sutil secundario" title="Novo caso em branco">Novo</button>
-        <button id="btn-abrir" class="btn sutil" title="Abrir caso salvo ou importar JSON">Abrir</button>
-        <button id="btn-salvar" class="btn primario" title="Salvar o preenchimento (Ctrl+S)">Salvar</button>
-        <button id="btn-salvar-como" class="btn sutil secundario" title="Salvar como novo arquivo">Salvar como</button>
-        <button id="btn-mais" class="btn sutil so-mais" title="Mais ações" aria-label="Mais ações">⋯ Mais</button>
-        <button id="btn-exportar" class="btn destaque" title="Exportar todo o preenchimento em JSON"><span class="rot-longo">Exportar JSON</span><span class="rot-curto">Exportar</span></button>
-        <button id="btn-tema" class="icone secundario" title="Alternar modo escuro" aria-label="Alternar modo escuro"></button>
-      </div>
-    </header>
-    <main id="view" tabindex="-1"></main>
   </div>
-</div>
-<div id="fundo-menu"></div>
+</header>
+<nav id="passos" aria-label="Etapas"></nav>
+<main id="view" tabindex="-1"></main>
+<footer id="rodape">
+  <button id="btn-voltar" class="btn">← Voltar</button>
+  <button id="btn-avancar" class="btn primario">Avançar →</button>
+</footer>
 <div id="modal" hidden></div>
 <div id="toasts" aria-live="polite"></div>
 <input id="arquivo-json" type="file" accept=".json,application/json" hidden>
+<input id="arquivo-midia" type="file" multiple hidden>
 <script src="core.js"></script>
+<script src="docx.js"></script>
 <script src="db.js"></script>
 <script src="app.js"></script>
 </body>

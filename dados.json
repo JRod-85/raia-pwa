@@ -1,0 +1,303 @@
+{
+ "versao": 2,
+ "temas": [
+  {
+   "nome": "Abuso sexual infantojuvenil",
+   "texto": "abuso sexual infantojuvenil"
+  },
+  {
+   "nome": "Sonofilia / diálogos reportados",
+   "texto": "sonofilia"
+  },
+  {
+   "nome": "Ameaça de ataque a escola",
+   "texto": "ameaça de ataque a escola"
+  },
+  {
+   "nome": "Suicídio / automutilação",
+   "texto": "suicídio e/ou automutilação"
+  },
+  {
+   "nome": "Racismo",
+   "texto": "racismo e discriminação racial em ambiente digital"
+  }
+ ],
+ "sigilo": [
+  "RESTRITO",
+  "CONFIDENCIAL",
+  "SECRETO",
+  "ORDINÁRIO"
+ ],
+ "origem": [
+  "NCMEC — CyberTipline",
+  "HSI (Homeland Security Investigations)",
+  "Meta Platforms",
+  "Google LLC",
+  "Notícia-crime",
+  "Denúncia (canal oficial)",
+  "Informe de inteligência",
+  "Cooperação internacional",
+  "Comunicação interinstitucional",
+  "Determinação da Autoridade Policial",
+  "Outro"
+ ],
+ "plataforma": [
+  "Telegram",
+  "WhatsApp",
+  "Instagram",
+  "Facebook",
+  "Discord",
+  "X (Twitter)",
+  "TikTok",
+  "YouTube",
+  "Kwai",
+  "Reddit",
+  "Snapchat",
+  "Google / Gmail",
+  "Dropbox",
+  "Mega",
+  "Outra"
+ ],
+ "natureza": {
+  "Abuso sexual infantojuvenil": [
+   "Compartilhamento de material de abuso sexual infantojuvenil",
+   "Armazenamento de material",
+   "Aliciamento de criança",
+   "Produção de material",
+   "Outra (descrever nos fatos)"
+  ],
+  "Sonofilia / diálogos reportados": [
+   "Violência sexual contra pessoa sedada/inconsciente",
+   "Registro e compartilhamento de conteúdo audiovisual",
+   "Grupo de compartilhamento",
+   "Outra (descrever nos fatos)"
+  ],
+  "Ameaça de ataque a escola": [
+   "Ameaça de ataque a instituição de ensino",
+   "Apologia a ataques",
+   "Planejamento de ataque",
+   "Outra (descrever nos fatos)"
+  ],
+  "Suicídio / automutilação": [
+   "Induzimento/instigação a suicídio",
+   "Induzimento/instigação a automutilação",
+   "Desafio on-line",
+   "Outra (descrever nos fatos)"
+  ],
+  "Racismo": [
+   "Discurso discriminatório",
+   "Ofensa racial dirigida a pessoa determinada",
+   "Divulgação de símbolos nazistas",
+   "Outra (descrever nos fatos)"
+  ]
+ },
+ "providencia": {
+  "Abuso sexual infantojuvenil": [
+   "Identificação de envolvidos",
+   "Encaminhamento à unidade PF competente",
+   "Encaminhamento à Polícia Civil",
+   "Comunicação à família",
+   "Acionamento do Conselho Tutelar",
+   "Preservação de dados/elementos",
+   "Cooperação com provedores/autoridades",
+   "Outra (detalhar)"
+  ],
+  "Sonofilia / diálogos reportados": [
+   "Prosseguir na identificação de possíveis vítimas, com adoção de procedimentos adequados à preservação de sua intimidade e segurança.",
+   "Obter ou complementar dados cadastrais e registros de acesso junto aos provedores, mediante o instrumento jurídico cabível e delimitação temporal pertinente.",
+   "Preservar registros e conteúdos digitais suscetíveis de exclusão, alteração ou expiração, observadas as formalidades legais.",
+   "Realizar exame pericial complementar de dispositivos, arquivos audiovisuais, metadados ou elementos de correlação, se necessário.",
+   "Aprofundar a atribuição de perfis e identificadores digitais, confrontando dados de provedores, dispositivos, contatos e demais fontes independentes.",
+   "Identificar a origem e o fluxo de circulação dos arquivos, distinguindo produção, recebimento, armazenamento e compartilhamento.",
+   "Avaliar a necessidade de oitivas, cooperação interinstitucional ou internacional e outras medidas investigativas pertinentes.",
+   "Verificar a existência de outras vítimas, arquivos, interlocutores, grupos ou canais relacionados aos mesmos fatos, sem extrapolar os limites da autorização aplicável.",
+   "Outra (detalhar)"
+  ],
+  "Ameaça de ataque a escola": [
+   "Identificação de envolvidos",
+   "Identificação da escola-alvo",
+   "Encaminhamento à unidade PF competente",
+   "Encaminhamento à Polícia Civil",
+   "Comunicação à família",
+   "Acionamento do Conselho Tutelar",
+   "Preservação de dados/elementos",
+   "Cooperação com provedores/autoridades",
+   "Outra (detalhar)"
+  ],
+  "Suicídio / automutilação": [
+   "Identificação de envolvidos",
+   "Encaminhamento à unidade PF competente",
+   "Encaminhamento à Polícia Civil",
+   "Comunicação à família",
+   "Acionamento do Conselho Tutelar",
+   "Preservação de dados/elementos",
+   "Cooperação com provedores/autoridades",
+   "Outra (detalhar)"
+  ],
+  "Racismo": [
+   "Identificação de envolvidos",
+   "Encaminhamento à unidade PF competente",
+   "Encaminhamento à Polícia Civil",
+   "Preservação de dados/elementos",
+   "Cooperação com provedores/autoridades",
+   "Outra (detalhar)"
+  ]
+ },
+ "blocos": [
+  {
+   "titulo": "Competência da Justiça Federal",
+   "texto": "Nos termos do art. 109, V e V-A, da Constituição Federal, combinado com o disposto no art. 2º da Lei 13.441/2017 e na jurisprudência consolidada do Supremo Tribunal Federal (Súmula 640/STF e RE 628.624/MG), compete à Justiça Federal processar e julgar os crimes praticados por meio da rede mundial de computadores que envolvam a exploração sexual de crianças e adolescentes ou cujo resultado, ainda que potencial, extrapole os limites territoriais nacionais, em razão da transnacionalidade e da necessidade de cooperação com autoridades estrangeiras e provedores de aplicação sediados no exterior.",
+   "uso": [
+    "Abuso sexual infantojuvenil",
+    "Sonofilia / diálogos reportados",
+    "Ameaça de ataque a escola",
+    "Suicídio / automutilação",
+    "Racismo"
+   ]
+  },
+  {
+   "titulo": "Transnacionalidade da Conduta",
+   "texto": "A conduta investigada apresenta caráter transnacional, uma vez que os dados, conteúdos ou comunicações analisados trafegaram por servidores e provedores de aplicação de internet sediados no exterior, dependendo de cooperação jurídica internacional, requisições diretas a provedores estrangeiros ou intermediação de organismos como o National Center for Missing and Exploited Children (NCMEC) para a obtenção, preservação e análise dos elementos de prova.",
+   "uso": [
+    "Abuso sexual infantojuvenil"
+   ]
+  },
+  {
+   "titulo": "Análise de Autoria",
+   "texto": "A identificação da autoria decorre da correlação entre os dados de conexão e de cadastro fornecidos pelos provedores de aplicação (endereços IP, registros de acesso, identificadores de conta/perfil) com os dados de conexão fornecidos pelos provedores de acesso à internet (operadoras de telefonia e ISPs), permitindo a individualização do usuário responsável pelo tráfego em cada evento relevante ao período investigado.",
+   "uso": []
+  },
+  {
+   "titulo": "Individualização das Condutas",
+   "texto": "Cada conduta atribuída aos investigados foi individualizada a partir da correlação cronológica e temática entre os elementos de informação coligidos (reports, diálogos, mídias e metadados), de modo a evidenciar, para cada investigado, a conduta especificamente praticada, o nexo de causalidade com o resultado e o correspondente enquadramento típico.",
+   "uso": []
+  },
+  {
+   "titulo": "Sugestão de Medidas Cautelares",
+   "texto": "Diante dos elementos de informação reunidos e do risco à integridade das potenciais vítimas, sugere-se a avaliação, pela autoridade policial e pelo Ministério Público Federal, da pertinência de representação por medidas cautelares, tais como busca e apreensão, quebra de sigilo telemático e bancário, afastamento de sigilo de dados cadastrais e, quando cabível, prisão preventiva ou temporária, resguardados os requisitos legais e a proporcionalidade da medida.",
+   "uso": []
+  },
+  {
+   "titulo": "Contextualização — NCMEC",
+   "texto": "O National Center for Missing and Exploited Children (NCMEC) é uma organização privada sem fins lucrativos com sede nos Estados Unidos, cuja missão institucional é ajudar a encontrar crianças desaparecidas, reduzir a exploração sexual infantil e prevenir a vitimização de crianças e adolescentes. O NCMEC trabalha com famílias, vítimas, indústria privada, aplicação da lei e o público para ajudar a prevenir sequestros de crianças, recuperar crianças desaparecidas e fornecer serviços para dissuadir e combater a exploração sexual infantil. Em 1998, o NCMEC criou a plataforma CyberTipline que fornece um canal oficial on-line para recebimento de denúncias relacionadas a crimes de abuso e exploração sexual infantil, tanto por parte de cidadãos quanto por provedores de serviços eletrônicos (Eletronic Service Providers). Nos Estados Unidos, esses provedores – como o Google, Meta, Dropbox, Microsoft, Discord, X Inc., entre outros – são legalmente obrigados a reportar  à CyberTipline quaisquer indícios de conteúdo contendo material de abuso sexual infantil (Child Sexual Abuse Material – CSAM). As informações recebidas pela CyberTipline são convertidas em relatórios (CyberTipline Reports), que, após geolocalização técnica dos usuários envolvidos, são enviados às autoridades competentes do país onde o usuário está situado. No caso do Brasil, esses relatórios são disponibilizados à Polícia Federal, que pode instaurar investigação própria ou redistribuí-los aos órgãos estaduais competentes. No presente caso, o material compartilhado pelo NCMEC à autoridade policial brasileira originou-se de denúncia obrigatória efetuada pelo provedor de serviços na Internet, conforme obrigação legal prevista na legislação norte-americana. Tais relatórios foram formalmente recebidos pela Polícia Federal e armazenados em servidor próprio conforme os protocolos de preservação da cadeia de custódia digital.",
+   "uso": [
+    "Abuso sexual infantojuvenil"
+   ]
+  },
+  {
+   "titulo": "Contextualização — HSI/Meta/Google",
+   "texto": "O Homeland Security Investigations (HSI), braço investigativo do Departamento de Segurança Interna dos Estados Unidos, atua em cooperação com provedores de aplicação como Meta Platforms e Google LLC no compartilhamento de informações relativas a crimes cibernéticos, sobretudo aqueles relacionados à exploração sexual infantil e a ameaças de violência, subsidiando as autoridades brasileiras com dados cadastrais, de conexão e de conteúdo, observados os tratados de cooperação jurídica internacional aplicáveis.",
+   "uso": [
+    "Abuso sexual infantojuvenil",
+    "Ameaça de ataque a escola"
+   ]
+  },
+  {
+   "titulo": "Atribuição da Polícia Federal",
+   "texto": "A atribuição para a apuração dos fatos narrados decorre do art. 144, §1º, I e IV, da Constituição Federal, e da legislação de regência (Lei 13.441/2017, Lei 10.446/2002), que atribuem à Polícia Federal a investigação de infrações penais praticadas em detrimento de bens, serviços e interesses da União ou de suas entidades, bem como de crimes com repercussão interestadual ou internacional que exijam repressão uniforme.",
+   "uso": [
+    "Abuso sexual infantojuvenil",
+    "Sonofilia / diálogos reportados",
+    "Ameaça de ataque a escola",
+    "Suicídio / automutilação",
+    "Racismo"
+   ]
+  },
+  {
+   "titulo": "Avaliação de Risco",
+   "texto": "A avaliação de risco considerou o teor das comunicações reportadas, o grau de detalhamento operacional demonstrado, o histórico de interações do(s) investigado(s) em comunidades ou fóruns de radicalização online, a eventual posse ou menção a armamentos e a proximidade temporal com a instituição de ensino apontada como alvo. Esses elementos fundamentam a classificação registrada exclusivamente nesta subseção.",
+   "uso": []
+  },
+  {
+   "titulo": "Radicalização Online",
+   "texto": "Os elementos de informação coligidos indicam possível processo de radicalização online do(s) investigado(s), caracterizado pelo consumo e compartilhamento de conteúdo glorificador de ataques a instituições de ensino, engajamento em comunidades virtuais dedicadas ao tema e eventual produção de conteúdo próprio manifestando ideação ou planejamento de conduta violenta.",
+   "uso": [
+    "Ameaça de ataque a escola"
+   ]
+  },
+  {
+   "titulo": "Contextualização — Sonofilia",
+   "texto": "Trata-se de análise técnica, em apoio à investigação de caso envolvendo abuso sexual, sonofilia e misoginia, no qual os investigados utilizam grupo de chat na plataforma Telegram para compartilhar fotos e vídeos de mulheres dopadas (em estado de inconsciência ou reduzida capacidade de resistência); incitar mutuamente os demais membros do grupo à prática de atos ilícitos contra as vítimas; difundir conteúdo misógino, promovendo subjugação de mulheres. A sonofilia — parafilia caracterizada pela atração sexual por pessoas em estado de sono ou inconsciência — é o pano de fundo comportamental que permeia as condutas investigadas, potencializando o risco às vítimas, que se encontram impossibilitadas de consentir ou resistir. A dinâmica descrita revela um modus operandi coletivo e organizado, com compartilhamento ativo de material, validação mútua de condutas ilícitas e possível coordenação para a prática de crimes contra a dignidade sexual. Há materialidade representada pelo compartilhamento de fotos e vídeos de mulheres sedadas e em estado de inconsciência, verificando-se: 1. prática de atos sexuais contra vítimas vulneráveis (em tese, estupro de vulnerável ou violação sexual); 2. registro e captação de material íntimo sem evidente e inequívoco consentimento das vítimas; 3. divulgação desse material em ambiente coletivo (grupo de Telegram); 4. incitação mútua entre os membros para a prática e replicação das condutas; 5. instruções operacionais como abordagem, modus operandi e níveis de dosagem na aplicação das substâncias; 6. associação de múltiplos indivíduos para fins ilícitos.",
+   "uso": [
+    "Sonofilia / diálogos reportados"
+   ]
+  },
+  {
+   "titulo": "Considerações Finais — Modelo Sonofilia",
+   "texto": "Ante o exposto, verificaram-se, s.m.j., possíveis condutas delituosas de estupro de vítima em condição de vulnerabilidade, haja vista o vídeo ter mostrado mulher em estado de inconsciência, atordoada ao ser acordada pelo suspeito, aparentemente sem apresentar capacidade de discernimento e resistência. Nesse sentido, considerando apenas os registros analisados por esta informação policial, os fatos observados sugerem não haver indícios de consentimento, por parte da vítima, dos atos praticados pelo suspeito.",
+   "uso": []
+  },
+  {
+   "titulo": "COORDENAÇÃO DE REPRESSÃO A CRIMES CIBERNÉTICOS DE ÓDIO (CCOD)",
+   "texto": "A Constituição Federal, em seu artigo 3º, inciso IV, elegeu como objetivo fundamental da República Federativa do Brasil a promoção do bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer formas de discriminação. Por essa razão, os discursos munidos de conteúdo discriminatório e intolerante não se subsomem à liberdade de expressão. Ao contrário, ferem princípios basilares ao harmônico desenvolvimento de uma sociedade plural. Ademais, a Carta Magna veda o anonimato na manifestação do pensamento (Art. 5º, inciso IV), o que possibilita a responsabilização caso ocorra abuso ou ofensa a direitos. Neste escopo, a Coordenação de Repressão a Crimes Cibernéticos de Ódio – CCOD/CGCIBER/DCIBER/PF desenvolve ações, no âmbito da Diretoria de Combate a Crimes Cibernéticos da Polícia Federal, de planejamento, orientação e centralização de ações relacionadas a prevenção e repressão de crimes de ódio em ambiente cibernético, quais sejam aqueles expressos na Lei nº 7.716/1989, que tipifica, entre outras condutas, a divulgação do nazismo e os crimes resultantes de preconceito de raça, cor, etnia, religião ou procedência nacional, ampliada aos casos de homotransfobia em virtude das decisões exaradas no âmbito da ADO 26/DF e MI 4.733/DF. Englobam-se nessas atribuições o monitoramento e a repressão de movimentos extremistas com ramificações no ambiente virtual, como organizações de ideologia neonazista e REMVE (Racially or Ethnically Motivated Violent Extremism - Extremismo Violento com Motivação Racial ou Étnica). A atuação da CCOD circunda, ainda, a inovação trazida pela Lei nº 13.642/2018, a qual definiu a atribuição investigativa da Polícia Federal para atuar em crimes praticados por meio da rede mundial de computadores que difundam conteúdo misógino, e a vigência da Lei nº 14.811/2024, que recentemente tipificou a prática do ciberbullying; além do tratamento a ser reservado, entre outros, às comunicações de incitação a crimes, ameaça e de ataques violentos a instituições de ensino com reflexos no ambiente cibernético, essencialmente quando a infração gerar repercussão interestadual ou internacional que exija repressão uniforme.",
+   "uso": [
+    "Abuso sexual infantojuvenil",
+    "Sonofilia / diálogos reportados",
+    "Ameaça de ataque a escola",
+    "Suicídio / automutilação",
+    "Racismo"
+   ]
+  },
+  {
+   "titulo": "Contextualização — Suicídio e Automutilação",
+   "texto": "A análise de ocorrências relacionadas a suicídio e automutilação deve distinguir, de forma objetiva, os fatos documentados, as comunicações digitais e eventual participação de terceiros. A avaliação jurídica deve permanecer vinculada aos elementos efetivamente coletados, especialmente quanto à existência de induzimento, instigação ou auxílio material e à eventual relação causal entre a conduta investigada e o resultado.",
+   "uso": [
+    "Suicídio / automutilação"
+   ]
+  },
+  {
+   "titulo": "Contextualização — Racismo e Discriminação Racial",
+   "texto": "A análise de conteúdo potencialmente racista deve considerar o contexto integral da manifestação, sua autoria, alcance, destinatários e forma de divulgação, distinguindo crítica, opinião e conteúdo discriminatório conforme os elementos concretamente documentados. A classificação jurídica deve observar a legislação aplicável e permanecer sujeita à confirmação pela autoridade competente.",
+   "uso": [
+    "Racismo"
+   ]
+  }
+ ],
+ "situacao_vitima": [
+  "Possível vítima",
+  "Vítima identificada",
+  "Vítima não identificada"
+ ],
+ "situacao_diligencia": [
+  "Realizada",
+  "Em andamento",
+  "Pendente",
+  "Sem resultado"
+ ],
+ "tipo_arquivo": [
+  "Vídeo",
+  "Fotografia",
+  "Áudio",
+  "Documento",
+  "Conversa exportada",
+  "Banco de dados",
+  "Outro"
+ ],
+ "termos_vedados": [
+  "art. ",
+  "artigo",
+  "lei n",
+  "§",
+  "código penal",
+  "crime de",
+  "tipific"
+ ],
+ "prompt": [
+  "FUNÇÃO",
+  "Atuar exclusivamente como revisor redacional da minuta de Informação de Polícia Judiciária (IPJ) transcrita ao final, em português brasileiro culto, com terminologia técnico-jurídica própria da atividade de polícia judiciária, sem alterar o conteúdo factual.",
+  "",
+  "REGRAS INEGOCIÁVEIS",
+  "1. Fonte única: a minuta abaixo. Nada além do registrado: sem invenção, inferência, complementação ou conhecimento externo. Dado ausente: manter ‘não informado’ e relacioná-lo em PENDÊNCIAS PARA O ANALISTA.",
+  "2. Redação impessoal e formal (voz passiva, ‘verifica-se’, ‘registra-se’, ‘consta’). Proibidos primeira pessoa, opinião, adjetivação valorativa e juízo de culpabilidade. Empregar ‘investigado’, nunca ‘criminoso’ ou ‘autor do crime’. Preservar a presunção de inocência.",
+  "3. Nenhuma análise própria: apenas relatar, ordenar e correlacionar o que já está registrado. Não criar conclusões.",
+  "4. Nos textos redigidos (seções 4, 6, 7 e 8), proibido citar artigo, lei, tipificação ou nome jurídico de crime; descrever as condutas pelos fatos (verbos, objeto, meios e circunstâncias). Os blocos da seção 3 e os quadros permanecem inalterados.",
+  "5. Nomes, identificadores, hashes, números de procedimento, datas (dd/mm/aaaa), horas (hh:mm) e trechos entre aspas: preservar exatamente, sem correção.",
+  "6. Manter a estrutura, a numeração das seções e os marcadores [INSERIR FIGURA: …].",
+  "",
+  "SAÍDA",
+  "Entregar somente o texto revisado da IPJ, na mesma ordem, seguido de PENDÊNCIAS PARA O ANALISTA (dados ausentes e ressalvas). Antes de entregar, auditar internamente cada afirmação contra a minuta e suprimir o que não tiver lastro. Não comentar estas instruções.",
+  "",
+  "MINUTA DA IPJ"
+ ],
+ "encerramento_padrao": "Por fim, cabe ressaltar que esta análise não é exaustiva, podendo ser complementada com novas pesquisas a critério da autoridade policial."
+}

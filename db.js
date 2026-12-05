@@ -29,7 +29,7 @@
   async function listar() {
     const todos = (await tx('readonly', (s) => s.getAll())) || [];
     return todos.sort((a, b) => (b.meta.salvo_em || '').localeCompare(a.meta.salvo_em || ''))
-      .map((r) => ({ arquivo: r.arquivo, nome: r.meta.nome || r.arquivo, salvo_em: r.meta.salvo_em || '', procedimento: r.estado.documento.procedimento || '', numero: r.estado.documento.numero || '' }));
+      .map((r) => ({ arquivo: r.arquivo, nome: r.meta.nome || r.arquivo, salvo_em: r.meta.salvo_em || '', procedimento: ((r.estado.caso || r.estado.documento || {}).procedimento) || '', numero: ((r.estado.caso || r.estado.documento || {}).numero) || '' }));
   }
   async function obter(arquivo) { return tx('readonly', (s) => s.get(arquivo)); }
   async function salvar(estado, arquivo) {
